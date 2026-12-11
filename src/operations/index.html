@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>비즈니스 운영·업무 개선 포트폴리오 | ○○○</title>
+<meta name="description" content="광고 보고의 집계 누락, 영업 문의 수기 배분, 정산 총액 비교를 직접 확인하고 고친 운영 실무 포트폴리오입니다.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 fill=%22%2314161B%22/%3E%3Cpath d=%22M7 17h18%22 stroke=%22%232340C8%22 stroke-width=%223%22/%3E%3Crect x=%227%22 y=%2222%22 width=%2218%22 height=%223%22 fill=%22%23FFD83A%22/%3E%3C/svg%3E">
+<link rel="preload" href="../assets/fonts/plex-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body class="p-ops">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<div class="wrap">
+  <header class="head">
+    <a class="name" href="../">○○○</a>
+    <nav aria-label="사이트"><a href="../">전체 포트폴리오</a></nav>
+  </header>
+
+  <main id="main">
+    <section class="ops-hero" aria-labelledby="role">
+      <div class="hero-title">
+        <h1 id="role">비즈니스 운영·<br>업무 개선</h1>
+        <p class="lead">틀린 숫자와 반복 업무를 찾아 고칩니다.</p>
+      </div>
+
+      <div class="sheet">
+        <a class="proof" href="#ad">
+          <span class="proof-num"><span class="was0" aria-hidden="true">0</span><span class="n15">15</span><span class="unit">건</span></span>
+          <span class="proof-txt">
+            <b>광고 보고서에 30일째 0건이던 캠페인에서, 빠져 있던 실제 접수 15건을 찾았습니다</b>
+            <span>이후 일일 보고에 홈페이지 접수를 합산하게 됐습니다 <span class="ev ev-s">본인 진술</span></span>
+          </span>
+        </a>
+        <a class="fix" href="#routing">
+          <span class="before"><span class="was">문의를 사람이 옮겨 적어 배분</span></span>
+          <span class="arrow" aria-hidden="true">→</span>
+          <span class="after"><b>새 문의만 골라 자동 순환 배정</b></span>
+        </a>
+        <a class="fix" href="#settle">
+          <span class="before"><span class="was">견적 총액끼리 비교</span></span>
+          <span class="arrow" aria-hidden="true">→</span>
+          <span class="after"><b>품목별 차액으로 좁혀 대조</b></span>
+        </a>
+      </div>
+
+      <dl class="credits hero-meta">
+        <div><dt>직무</dt><dd>마케팅 운영지원, 중소기업</dd></div>
+        <div><dt>기간</dt><dd><span class="tbd">재직 기간 입력 예정</span></dd></div>
+        <div><dt>업무</dt><dd>광고 운영과 일일 보고, 영업 문의 배분, 정산 대조</dd></div>
+      </dl>
+    </section>
+
+    <!-- ============ 사례 1: 광고 집계 ============ -->
+    <section class="case" id="ad" aria-labelledby="ad-t">
+      <p class="case-k">광고 보고</p>
+      <h2 id="ad-t">보고서의 0건 뒤에 실제 접수 15건이 있었습니다</h2>
+      <div class="case-grid">
+        <div>
+          <figure class="panel">
+            <figcaption class="panel-cap"><b>같은 30일, 두 기록</b></figcaption>
+            <div class="days-row">
+              <span class="lbl">광고 관리자 전환 집계</span>
+              <div class="days" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+              <span class="total z" aria-label="30일 모두 0건">0</span>
+            </div>
+            <div class="days-row">
+              <span class="lbl">회사 내부 접수 기록</span>
+              <div class="bar15" aria-hidden="true"></div>
+              <span class="total ok" aria-label="30일 합계 15건">15</span>
+            </div>
+          </figure>
+          <figure class="panel">
+            <figcaption class="panel-cap"><b>어디서 끊겼나</b></figcaption>
+            <ol class="pipe">
+              <li><span class="dot" aria-hidden="true">✓</span>광고 클릭</li>
+              <li><span class="dot" aria-hidden="true">✓</span>홈페이지 도착</li>
+              <li class="broken"><span class="dot" aria-hidden="true">✓</span>상담 신청<span class="cut" aria-hidden="true">✕</span></li>
+              <li><span class="dot" aria-hidden="true">?</span>메타에 전달</li>
+              <li class="end"><span class="dot" aria-hidden="true">0</span>일일 보고서</li>
+            </ol>
+            <p class="sr">광고 클릭, 홈페이지 도착, 상담 신청까지는 정상이고, 상담 신청이 메타로 전달되는 단계가 끊겨 일일 보고서에 0건으로 남았습니다.</p>
+          </figure>
+        </div>
+        <div class="facts">
+          <p class="result">홈페이지가 접수 신호를 메타에 보내지 못해, 접수가 있어도 보고서에는 0으로 남았습니다.</p>
+          <p class="role"><b>제 역할</b> 지시 없이 문제를 제기하고, 픽셀·홈페이지 소스를 확인해 원인을 보고했습니다.</p>
+          <p class="caveat">광고 효율을 올린 일이 아니라, 보고 누락을 바로잡은 일입니다.</p>
+        </div>
+      </div>
+      <details class="more">
+        <summary>과정과 근거</summary>
+        <div class="body">
+          <div><h4>과정</h4><ul>
+            <li>지사 간 광고 단가 차이에 의문을 가짐</li>
+            <li>이벤트 관리자, 픽셀 진단 도구, 홈페이지 소스 확인</li>
+            <li>보고 전에 결론이 틀렸을 가능성을 다시 검증</li>
+            <li>보고 후 상급자가 일일 보고에 홈페이지 접수 수동 합산을 지시 <span class="ev ev-s">본인 진술</span></li>
+          </ul></div>
+          <div><h4>근거와 한계</h4><ul>
+            <li>광고 계정 30일 일별 조회에서 해당 캠페인 전환 0건</li>
+            <li>15건은 본인이 확인한 같은 기간 홈페이지 접수 수</li>
+            <li>15건의 광고 귀속·중복 여부, 픽셀 복구는 확인 전입니다</li>
+            <li>점검 항목 정리와 계정 조회에 AI를 썼고, 의심·재검증·보고 판단은 본인이 했습니다</li>
+          </ul></div>
+        </div>
+      </details>
+    </section>
+
+    <!-- ============ 사례 2: 문의 배분 ============ -->
+    <section class="case" id="routing" aria-labelledby="rt-t">
+      <p class="case-k">영업 문의 배분</p>
+      <h2 id="rt-t">새 문의만 골라 담당자에게 돌아가며 배정합니다</h2>
+      <div class="case-grid">
+        <figure class="panel" id="demo">
+          <figcaption class="demo-top">
+            <span class="panel-cap" style="margin:0"><b>배정 규칙 시연</b><span class="ev ev-x">예시 데이터</span></span>
+            <span class="demo-btns">
+              <button class="btn" type="button" data-act="arrive">새 문의 들어오기</button>
+              <button class="btn primary" type="button" data-act="run">5분 주기 실행</button>
+              <button class="btn" type="button" data-act="reset" aria-label="시연 처음으로">처음으로</button>
+            </span>
+          </figcaption>
+          <div class="demo">
+            <div class="inbox"><h4>수집 시트</h4><ul id="inbox"></ul></div>
+            <div class="reps"><h4>담당자 시트</h4><div class="cols" id="reps"></div></div>
+          </div>
+          <p class="log" id="log" role="status" aria-live="polite">‘새 문의 들어오기’를 누른 뒤 실행해 보세요.</p>
+          <noscript><p class="log">시연은 자바스크립트가 필요합니다. 규칙: 이미 배정된 문의 ID는 건너뛰고, 새 ID만 다음 담당자에게 순서대로 넘깁니다. 수기 접수는 그대로 둡니다.</p></noscript>
+        </figure>
+        <div class="facts">
+          <p class="result">담당자 4명 순환 배정을 현업에 적용했고, 인원이 늘자 5명 전환본을 만들어 테스트 68건을 통과했습니다. <span class="ev ev-f">코드 확인</span></p>
+          <p class="role"><b>제 역할</b> 수기 전달의 문제를 찾고, 지켜야 할 조건을 정해 현장에 맞췄습니다. 코드는 AI로 작성하고 직접 검증했습니다.</p>
+        </div>
+      </div>
+      <details class="more">
+        <summary>과정과 근거</summary>
+        <div class="body">
+          <div><h4>지킨 조건</h4><ul>
+            <li>기존 상담 내용과 전화·메신저 수기 접수는 건드리지 않는다</li>
+            <li>날짜가 아니라 문의 ID로 새 문의를 판단한다</li>
+            <li>이미 배정된 ID는 다시 배정하지 않는다</li>
+            <li>5명 전환본: 배정 순서 유지, 자동 백업, 실행 전 미리보기</li>
+          </ul></div>
+          <div><h4>근거와 한계</h4><ul>
+            <li>4명판 현업 적용은 지원서에 쓴 본인 설명 <span class="ev ev-s">본인 진술</span></li>
+            <li>5명 전환본 코드와 적용 안내문, 모의 검증 68건 <span class="ev ev-f">코드 확인</span></li>
+            <li>실행 기록, 적용 기간, 줄어든 작업 시간, 5명판 실제 적용은 확인 전입니다</li>
+          </ul></div>
+        </div>
+      </details>
+    </section>
+
+    <!-- ============ 사례 3: 정산 ============ -->
+    <section class="case" id="settle" aria-labelledby="st-t">
+      <p class="case-k">정산 대조</p>
+      <h2 id="st-t">총액이 아니라 품목별로 차이를 찾았습니다</h2>
+      <div class="case-grid">
+        <figure class="panel">
+          <figcaption class="panel-cap"><b>수정 견적 A와 B의 차이</b><span class="ev ev-x">예시 데이터</span></figcaption>
+          <div class="totals">
+            <span>총액끼리</span>
+            <span class="two" aria-hidden="true"><span style="width:92%">A</span><span style="width:94%">B</span></span>
+            <span class="v">+2,000</span>
+          </div>
+          <div class="div-row"><span class="k">품목 가</span><span class="div-track" aria-hidden="true"><span class="div-bar pos" style="width:28%"></span></span><span class="v">+5,000</span></div>
+          <div class="div-row"><span class="k">품목 나</span><span class="div-track" aria-hidden="true"><span class="div-bar pos" style="width:17%"></span></span><span class="v">+3,000</span></div>
+          <div class="div-row"><span class="k">품목 다</span><span class="div-track" aria-hidden="true"><span class="div-bar neg" style="width:34%"></span></span><span class="v">−6,000</span></div>
+          <div class="div-row zero"><span class="k">대행비</span><span class="div-track" aria-hidden="true"></span><span class="v">0</span></div>
+          <p class="pipe-cap">총액 차이는 2,000원뿐이지만, 품목별로는 서로 상쇄된 차이가 세 군데 있습니다. 단위 원, 세전.</p>
+        </figure>
+        <div class="facts">
+          <p class="result">같은 대행비를 두 번 조정하지 않도록 기준을 바로잡고, 상대측 계산과의 차이를 품목 3개로 좁혔습니다.</p>
+          <p class="role"><b>제 역할</b> 비교 범위를 물품대금으로 맞추고, 영수증으로 확인할 품목을 특정했습니다. 계산에는 AI를 썼습니다.</p>
+        </div>
+      </div>
+      <details class="more">
+        <summary>과정과 근거</summary>
+        <div class="body">
+          <div><h4>과정</h4><ul>
+            <li>물품대금과 전체 정산액을 나눠 같은 범위끼리 비교</li>
+            <li>전후 같은 대행비는 조정액에서 제외</li>
+            <li>차이가 남는 품목만 영수증 대조 대상으로 특정</li>
+          </ul></div>
+          <div><h4>근거와 한계</h4><ul>
+            <li>당시 정산 대조 작업 요약 <span class="ev ev-s">본인 진술</span></li>
+            <li>위 금액은 비교 방법을 보여주는 가상 값입니다 <span class="ev ev-x">예시 데이터</span></li>
+            <li>실제 결제 영수증과 최종 지급액은 확인 전입니다</li>
+          </ul></div>
+        </div>
+      </details>
+    </section>
+
+    <section class="use" aria-labelledby="use-t">
+      <h2 id="use-t">맞닿은 업무</h2>
+      <ul>
+        <li><b>영업 운영</b><span>문의 배분 규칙과 누락·중복 점검</span></li>
+        <li><b>마케팅 운영</b><span>매체 집계와 실제 접수 대조</span></li>
+        <li><b>정산·매입 관리</b><span>항목 단위 차액 검토</span></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div>
+      <p class="legend" aria-label="근거 표시 안내"><span><span class="ev ev-f">코드 확인</span> 원본 파일로 확인</span><span><span class="ev ev-s">본인 진술</span> 당시 업무 기록과 본인 설명</span><span><span class="ev ev-x">예시 데이터</span> 방법을 보여주는 가상 값</span></p>
+      <p style="margin-top:10px">익명 프로토타입입니다. 회사명, 담당자, 실제 금액은 지웠습니다.</p>
+    </div>
+    <a class="next" href="../content/"><small>다른 분야도 보기</small>콘텐츠 기획·영상 편집</a>
+  </footer>
+</div>
+<script src="../assets/js/routing-demo.js" defer></script>
+</body>
+</html>
